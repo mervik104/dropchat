@@ -149,12 +149,12 @@ Web публикуется workflow `.github/workflows/pages.yml` после у�
 
 | Variable | Пример | Назначение |
 | --- | --- | --- |
-| `VITE_API_URL` | `https://dropchat.stepanenkoboris.ru` | Worker без `/api` |
+| `VITE_API_URL` | `https://api-drop.mervik.ru` | Worker без `/api` |
 
 Локальная проверка сборки:
 
 ```sh
-VITE_API_URL="https://dropchat.stepanenkoboris.ru" \
+VITE_API_URL="https://api-drop.mervik.ru" \
 VITE_BASE="/" \
 npm run build --workspace @dropchat/web
 ```
@@ -170,7 +170,7 @@ custom domain `drop.mervik.ru`; DNS должен указывать на GitHub 
 ### Worker health
 
 ```sh
-curl -sS https://dropchat.stepanenkoboris.ru/api/health
+curl -sS https://api-drop.mervik.ru/api/health
 ```
 
 Ожидается:
@@ -185,7 +185,7 @@ curl -sS https://dropchat.stepanenkoboris.ru/api/health
 
 ```sh
 curl -i -X OPTIONS \
-  "https://dropchat.stepanenkoboris.ru/api/devices" \
+  "https://api-drop.mervik.ru/api/devices" \
   -H "Origin: https://<github-user>.github.io" \
   -H "Access-Control-Request-Method: POST"
 ```
@@ -196,7 +196,7 @@ curl -i -X OPTIONS \
 
 ```sh
 curl -i -X OPTIONS \
-  "https://dropchat.stepanenkoboris.ru/api/devices" \
+  "https://api-drop.mervik.ru/api/devices" \
   -H "Origin: https://evil.example" \
   -H "Access-Control-Request-Method: POST"
 ```
@@ -206,7 +206,7 @@ curl -i -X OPTIONS \
 ### Gateway защищён ключом
 
 ```sh
-curl -i https://drive.stepanenkoboris.ru/health
+curl -i https://drive.mervik.ru/health
 ```
 
 Без `X-Internal-Key` ожидается `401`. Публичный custom domain настроен в

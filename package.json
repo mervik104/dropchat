@@ -21,7 +21,8 @@
     "smoke:linking": "bash scripts/smoke-linking.sh",
     "test:scripts": "vitest run --config vitest.config.ts",
     "coverage:scripts": "vitest run --config vitest.config.ts --coverage",
-    "dev:workers": "wrangler dev -c worker/wrangler.jsonc -c drive-gateway/wrangler.jsonc --persist-to .wrangler/state"
+    "dev:workers": "wrangler dev -c worker/wrangler.jsonc -c drive-gateway/wrangler.jsonc --persist-to .wrangler/state",
+    "deploy": "npm run deploy --workspace @dropchat/drive-gateway && npm run deploy --workspace @dropchat/worker"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",

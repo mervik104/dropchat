@@ -155,7 +155,7 @@ npx wrangler secret put INTERNAL_KEY --config worker/wrangler.jsonc
 Проверьте, что gateway защищён внутренним ключом:
 
 - `workers_dev: false` и `preview_urls: false` уже стоят в конфиге;
-- `drive.stepanenkoboris.ru` без `X-Internal-Key` отвечает `401`.
+- `drive.mervik.ru` без `X-Internal-Key` отвечает `401`.
 
 ## 9. Ротация и отзыв
 
@@ -190,4 +190,4 @@ npx wrangler secret put INTERNAL_KEY --config worker/wrangler.jsonc
 - [ ] `node scripts/get-refresh-token.mjs` создал папку и выдал refresh token.
 - [ ] Оба Worker запускаются одной командой `wrangler dev` с двумя конфигами.
 - [ ] Секреты задеплоены через `wrangler secret put`.
-- [ ] `drive.stepanenkoboris.ru` без внутреннего ключа отвечает `401`.
+- [ ] `drive.mervik.ru` без внутреннего ключа отвечает `401`.

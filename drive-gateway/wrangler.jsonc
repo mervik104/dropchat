@@ -8,7 +8,7 @@
   "preview_urls": false,
   "routes": [
     {
-      "pattern": "drive.stepanenkoboris.ru",
+      "pattern": "drive.mervik.ru",
       "custom_domain": true
     }
   ],

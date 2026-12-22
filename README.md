@@ -5,8 +5,8 @@
 Cloudflare Workers, D1 и прямой WebRTC-канал между устройствами.
 
 - Production UI: <https://drop.mervik.ru/>
-- Worker: <https://dropchat.stepanenkoboris.ru>
-- API health: <https://dropchat.stepanenkoboris.ru/api/health>
+- Worker: <https://api-drop.mervik.ru>
+- API health: <https://api-drop.mervik.ru/api/health>
 
 ## Возможности
 
@@ -324,7 +324,7 @@ Web деплоится через GitHub Actions:
 Проверка после деплоя:
 
 ```sh
-curl -sS https://dropchat.stepanenkoboris.ru/api/health
+curl -sS https://api-drop.mervik.ru/api/health
 # {"ok":true,"app":"DropChat"}
 ```
 
