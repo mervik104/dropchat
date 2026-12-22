@@ -60,7 +60,7 @@ export function Composer({ onSend, onAttach }: ComposerProps) {
   return (
     <form
       onSubmit={handleSubmit}
-      className="relative flex w-full min-w-0 max-w-full shrink-0 items-end gap-1.5 border-t border-border bg-surface px-2 pt-2 pb-[max(0.5rem,env(safe-area-inset-bottom))] sm:gap-2 sm:px-3 sm:pt-2.5 sm:pb-[max(0.75rem,env(safe-area-inset-bottom))]"
+      className="dc-composer relative flex w-full min-w-0 max-w-full shrink-0 items-end gap-1.5 border-t border-border bg-surface pt-2 sm:gap-2 sm:pt-2.5"
     >
       <label
         className="flex size-10 shrink-0 cursor-pointer items-center justify-center rounded-full text-muted transition-colors hover:bg-sunken hover:text-fg focus-within:ring-2 focus-within:ring-focus/40"
@@ -91,7 +91,7 @@ export function Composer({ onSend, onAttach }: ComposerProps) {
           onChange={(event) => setText(event.target.value)}
           onKeyDown={handleKeyDown}
           placeholder="Сообщение"
-          className="dc-composer-input block max-h-40 min-h-10 w-full min-w-0 resize-none bg-transparent py-2.5 text-base leading-5 text-fg placeholder:text-muted focus:outline-none sm:text-[15px]"
+          className="dc-composer-input block max-h-40 min-h-10 w-full min-w-0 resize-none bg-transparent py-2.5 text-[16px] leading-5 text-fg placeholder:text-muted focus:outline-none"
         />
       </div>
 

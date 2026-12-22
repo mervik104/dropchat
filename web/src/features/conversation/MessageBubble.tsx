@@ -38,7 +38,7 @@ export function MessageBubble({
     <div className={cx("flex animate-message-in", own ? "justify-end" : "justify-start")}>
       <div
         className={cx(
-          "group relative max-w-[86%] rounded-bubble px-3.5 py-2.5 text-sm shadow-soft sm:max-w-[72%]",
+          "group relative min-w-0 max-w-[85%] rounded-bubble px-3.5 py-2.5 text-sm shadow-soft [word-break:break-word] [overflow-wrap:anywhere]",
           own
             ? message.transport === "p2p"
               ? "rounded-br-md bg-bubble-local text-bubble-local-fg [text-shadow:0_1px_2px_rgb(0_0_0_/_0.25)]"
@@ -55,7 +55,7 @@ export function MessageBubble({
           />
         ) : (
           <>
-            <p className="whitespace-pre-wrap break-words pr-6 [overflow-wrap:anywhere]">
+            <p className="min-w-0 whitespace-pre-wrap break-words pr-6 [word-break:break-word] [overflow-wrap:anywhere]">
               {message.text}
             </p>
             <CopyButton

@@ -68,7 +68,7 @@ export function ChatListPanel({
   return (
     <aside
       className={[
-        "w-full flex-col border-border bg-canvas md:flex md:w-[360px] md:shrink-0 md:border-r",
+        "min-h-0 w-full flex-col border-border bg-canvas md:flex md:w-[360px] md:shrink-0 md:border-r",
         hasSelection ? "hidden" : "flex",
       ].join(" ")}
     >
@@ -89,7 +89,7 @@ export function ChatListPanel({
         </div>
       ) : null}
 
-      <div className="dc-scroll-contain flex-1 overflow-y-auto px-3 pb-[max(1rem,env(safe-area-inset-bottom))] pt-4">
+      <div className="dc-scroll-contain min-h-0 flex-1 overflow-y-auto px-3 pb-[max(1rem,env(safe-area-inset-bottom))] pt-4 [-webkit-overflow-scrolling:touch]">
         {searching && !hasResults ? (
           <EmptyState
             compact

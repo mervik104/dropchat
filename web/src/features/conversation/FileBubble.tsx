@@ -24,12 +24,12 @@ export function FileBubble({
   onDownload,
 }: FileBubbleProps) {
   return (
-    <div className="min-w-52 max-w-full">
-      <div className="flex items-start gap-2.5">
+    <div className="min-w-0 max-w-full">
+      <div className="flex min-w-0 items-start gap-2.5">
         <span
           aria-hidden="true"
           className={cx(
-            "flex size-10 shrink-0 items-center justify-center rounded-control",
+            "flex h-[40px] w-[40px] min-w-[40px] shrink-0 items-center justify-center whitespace-nowrap rounded-control",
             own ? "bg-current/15 text-current" : "bg-surface/80 text-accent",
           )}
         >
@@ -40,7 +40,10 @@ export function FileBubble({
           />
         </span>
         <div className="min-w-0 flex-1 pt-0.5">
-          <p className="break-words font-semibold leading-5 [overflow-wrap:anywhere]">
+          <p
+            className="min-w-0 overflow-hidden text-ellipsis whitespace-nowrap font-semibold leading-5"
+            title={message.fileName ?? undefined}
+          >
             {message.fileName}
           </p>
           <p className="mt-0.5 text-xs">{formatFileSize(message.fileSize!)}</p>

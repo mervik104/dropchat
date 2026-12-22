@@ -48,7 +48,7 @@ export function ChatListHeader({
             placeholder="Поиск"
             value={searchValue}
             onChange={(event) => onSearchChange(event.target.value)}
-            className="h-full min-w-0 flex-1 bg-transparent text-sm text-fg placeholder:text-muted focus:outline-none [&::-webkit-search-cancel-button]:cursor-pointer"
+            className="h-full min-w-0 flex-1 bg-transparent text-[16px] text-fg placeholder:text-muted focus:outline-none [&::-webkit-search-cancel-button]:cursor-pointer"
           />
         </div>
         <Button

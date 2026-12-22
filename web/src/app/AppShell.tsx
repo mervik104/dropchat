@@ -47,13 +47,7 @@ export function AppShell({
   }, []);
 
   return (
-    <main
-      style={{
-        height: "var(--dc-app-height, 100dvh)",
-        top: "var(--dc-app-top, 0px)",
-      }}
-      className="fixed inset-x-0 overflow-hidden bg-canvas text-fg md:p-4"
-    >
+    <main className="dc-app-shell fixed inset-0 flex flex-col overflow-hidden bg-canvas text-fg md:p-4">
       {notification}
 
       {connectionIndicator ? (
@@ -67,12 +61,12 @@ export function AppShell({
         </div>
       ) : null}
 
-      <div className="mx-auto flex h-full min-h-0 w-full overflow-hidden bg-surface shadow-card md:max-w-[1440px] md:rounded-sheet md:border md:border-border">
+      <div className="mx-auto flex min-h-0 w-full flex-1 overflow-hidden bg-surface shadow-card md:max-w-[1440px] md:rounded-sheet md:border md:border-border">
         {sidebar}
 
         <section
           className={[
-            "min-h-0 min-w-0 flex-1 flex-col bg-surface",
+            "min-h-0 min-w-0 flex-1 flex-col overflow-hidden bg-surface",
             hasSelection
               ? "flex animate-pane-in"
               : "hidden md:flex",
