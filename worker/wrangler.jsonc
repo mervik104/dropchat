@@ -35,7 +35,7 @@
   ],
   "routes": [
     {
-      "pattern": "api-drop.mervik.ru",
+      "pattern": "dropchat.stepanenkoboris.ru",
       "custom_domain": true
     }
   ],

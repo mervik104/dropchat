@@ -206,7 +206,7 @@ curl -i -X OPTIONS \
 ### Gateway защищён ключом
 
 ```sh
-curl -i https://drive.mervik.ru/health
+curl -i https://drive.stepanenkoboris.ru/health
 ```
 
 Без `X-Internal-Key` ожидается `401`. Публичный custom domain настроен в
